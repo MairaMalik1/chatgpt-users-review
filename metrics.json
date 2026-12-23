@@ -1,0 +1,21 @@
+{
+  "comparison": {
+    "Majority baseline": {
+      "accuracy": 0.821560731388768,
+      "macro_f1": 0.3006801501707844
+    },
+    "Naive Bayes": {
+      "accuracy": 0.864878101872007,
+      "macro_f1": 0.4905221989144035
+    },
+    "Linear SVM": {
+      "accuracy": 0.8575859817152808,
+      "macro_f1": 0.5930371670034288
+    },
+    "Logistic Regression": {
+      "accuracy": 0.7998476273400087,
+      "macro_f1": 0.5771216204766668
+    }
+  },
+  "report": "              precision    recall  f1-score   support\n\n    Negative      0.649     0.680     0.664      2278\n     Neutral      0.201     0.173     0.186      1001\n    Positive      0.928     0.930     0.929     15097\n\n    accuracy                          0.858     18376\n   macro avg      0.593     0.594     0.593     18376\nweighted avg      0.854     0.858     0.855     18376\n"
+}
